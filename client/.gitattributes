@@ -1,0 +1,30 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Source code files should always use LF
+*.js   text eol=lf
+*.jsx  text eol=lf
+*.ts   text eol=lf
+*.tsx  text eol=lf
+*.json text eol=lf
+*.css  text eol=lf
+*.scss text eol=lf
+*.html text eol=lf
+*.md   text eol=lf
+
+# Shell scripts (Linux/macOS) use LF
+*.sh   text eol=lf
+
+# PowerShell scripts (Windows) use CRLF
+*.ps1  text eol=crlf
+
+# Batch files (Windows) use CRLF
+*.bat  text eol=crlf
+
+# Ignore binaries (no line ending conversion)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
